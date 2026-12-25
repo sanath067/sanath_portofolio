@@ -22,7 +22,10 @@ This is my personal portfolio website showcasing my education, technical skills,
 
 ## Projects Highlighted
 - Car Insurance Claim Prediction
-- Predictive Analytics Workflow
+- SustainFlow AI
+- Online Class Attention Tracker
+- Secure RAG Assistant 
+- Sanath Portfolio
 
 ## Skills
 - Python
