@@ -1,4 +1,3 @@
-# sanath_portfolio
 # Personal Portfolio Website
 
 ## Overview
@@ -21,31 +20,19 @@ This is my personal portfolio website showcasing my education, technical skills,
 - JavaScript
 
 ## Projects Highlighted
-- Car Insurance Claim Prediction
 - SustainFlow AI
+- Secure RAG Assistant (ongoing)
 - Online Class Attention Tracker
-- Secure RAG Assistant 
-- Sanath Portfolio
-
-## Skills
-- Python
-- C/C++
-- HTML, CSS, JavaScript
-- MySQL
-- MongoDB
-- Machine Learning
-- Data Analytics
-- Tableau
-
-## Internship
-Machine Learning Intern at Manipal Institute of Technology, working on predictive analytics and machine learning projects.
+- Credit Card Fraud Detection
+- Car Insurance Claim Prediction
+- Electric Vehicle Analysis
 
 ## How to Run
 1. Clone the repository
 2. Open `index.html` in any web browser
 
 ## Live Demo
-(Add your GitHub Pages link here if hosted)
+https://sanath-protofolio.vercel.app
 
 ## Author
 Sanath Shetty
