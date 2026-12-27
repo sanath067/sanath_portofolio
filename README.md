@@ -22,7 +22,7 @@ This is my personal portfolio website showcasing my education, technical skills,
 ## Projects Highlighted
 - SustainFlow AI
 - NMAMIT Venue Bookings
-- Secure RAG Assistant (ongoing)
+- Secure RAG Assistant
 - Online Class Attention Tracker
 - Credit Card Fraud Detection
 - Car Insurance Claim Prediction

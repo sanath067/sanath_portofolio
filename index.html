@@ -185,13 +185,17 @@
               </div>
             </article>
             <article class="project-card">
-              <h3>Secure RAG Assistant (ongoing)</h3>
-              <p>Role-aware document Q&amp;A chatbot.</p>
+              <h3>Secure RAG Assistant</h3>
+              <p>Document Q&amp;A chatbot where each user only gets answers from files their role can read.</p>
               <ul class="bullets compact">
-                <li>Filters content by user role before retrieval, so the LLM never sees restricted files, and cites its answers</li>
-                <li>Adding JWT login with TOTP 2FA, prompt-injection defenses and an audit log</li>
+                <li>Filters documents by role during retrieval, so the LLM never sees restricted files, and cites its answers</li>
+                <li>Has prompt-injection blocking, a login attempt limit and an audit log; no data leaked in 10 attack prompts</li>
               </ul>
-              <p class="tech">Next.js • TypeScript • Supabase pgvector • JWT</p>
+              <p class="tech">Next.js • TypeScript • Supabase pgvector • Gemini • JWT</p>
+              <div class="project-links">
+                <a href="https://secure-rag-assistant-zeta.vercel.app" target="_blank" rel="noreferrer">Live demo</a>
+                <a href="https://github.com/sanath067/secure-rag-assistant" target="_blank" rel="noreferrer">Code</a>
+              </div>
             </article>
             <article class="project-card">
               <h3>Online Class Attention Tracker</h3>
